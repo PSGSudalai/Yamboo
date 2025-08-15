@@ -82,12 +82,12 @@ const Footer = () => {
                   </div>
                 </div>
               </div>
-              <div class="col-lg-2 col-md-4 pt-40">
+              <div class="col-lg-2 col-md-4 pt-40 pl-50">
                 <div class="footer-widget-item">
-                  <h3 class="footer-widget-title">Useful Links</h3>
+                  <h3 class="footer-widget-title"> Links</h3>
                   <ul class="footer-widget-list-item">
                     <li>
-                      <a href="#">About Yamboo</a>
+                      <a href="#">Home</a>
                     </li>
                     <li>
                       <a href="#">Shop</a>

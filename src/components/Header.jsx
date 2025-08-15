@@ -58,9 +58,9 @@ const Header = () => {
                         <li>
                           <Link to="/shop">Shop</Link>
                         </li>
-                        <li>
+                        {/* <li>
                           <Link to="/about">About Us</Link>
-                        </li>
+                        </li> */}
                         <li>
                           <Link to="/about#contact-form-section">Contact Us</Link>
                         </li>
